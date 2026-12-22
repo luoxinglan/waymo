@@ -4,7 +4,7 @@
 # webpage.
 
 # Replace this path with your own tfrecords.
-FILENAME = '/home/heihuhu/PycharmProjects/waymo/data/uncompressed_tf_example_training_training_tfexample.tfrecord-00001-of-01000'
+FILENAME = 'data/uncompressed_tf_example_training_training_tfexample.tfrecord-00001-of-01000'
 
 import math
 import os
